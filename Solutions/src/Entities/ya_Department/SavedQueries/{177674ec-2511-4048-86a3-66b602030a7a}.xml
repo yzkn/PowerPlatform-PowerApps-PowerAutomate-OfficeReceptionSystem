@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{177674ec-2511-4048-86a3-66b602030a7a}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_name" select="1" icon="1" preview="1">
+        <row name="result" id="ya_departmentid">
+          <cell name="ya_name" width="150" />
+          <cell name="ya_sortorder" width="100" />
+          <cell name="ya_phone" width="192" />
+          <cell name="ya_extension" width="83" />
+          <cell name="createdon" width="106" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_department">
+          <attribute name="ya_departmentid" />
+          <attribute name="ya_name" />
+          <attribute name="createdon" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_phone" />
+          <attribute name="ya_extension" />
+          <attribute name="ya_sortorder" />
+          <order attribute="ya_sortorder" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなDepartments" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

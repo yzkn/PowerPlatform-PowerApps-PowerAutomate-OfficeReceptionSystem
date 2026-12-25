@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_natori_f3385</Name>
+  <AppVersion>2026-12-25T00:00:00Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.22043.14.0</CreatedByClientVersion>
+  <MinClientVersion>3.22043.14.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","publisherVersion":"3.22043.14","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20220427T035302Z-3.22043.14.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(54, 176, 75, 1)</BackgroundColor>
+  <DisplayName>Natori</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"9b90f55d-8e7b-4f9f-9caa-5b092e1e16df":{"id":"/providers/microsoft.powerapps/apis/shared_office365users","displayName":"Office 365 ユーザー","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1573/1.0.1573.2770/office365users/icon.png","dataSources":["Office365ユーザー"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["SearchUserV2"]},"34f67edd-726f-4d9a-b83a-b3f4e343a625":{"id":"/providers/microsoft.powerapps/apis/shared_logicflows","displayName":"ロジック フロー","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1534/1.0.1534.2605/logicflows/icon.png","dataSources":["SendNotification"],"dependencies":["0bc406ca-8631-4fc0-91e0-db0b9476764e","58273ef6-9e23-4c07-80f6-dcbf2cd20b3d"],"dependents":[],"parameterHints":{"workflowName":{"value":"56a06124-8652-43a8-9a45-1f544e491c9e"},"workflowEntityId":{"value":"8f415967-23c6-ec11-a7b5-000d3acf0035"},"0bc406ca-8631-4fc0-91e0-db0b9476764e":{"value":"shared_commondataserviceforapps"},"58273ef6-9e23-4c07-80f6-dcbf2cd20b3d":{"value":"shared_teams"}},"parameterHintsV2":{"workflowName":{"value":"56a06124-8652-43a8-9a45-1f544e491c9e"},"workflowEntityId":{"value":"8f415967-23c6-ec11-a7b5-000d3acf0035"},"shared_commondataserviceforapps":{"value":"0bc406ca-8631-4fc0-91e0-db0b9476764e"},"shared_teams":{"value":"58273ef6-9e23-4c07-80f6-dcbf2cd20b3d"}},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard","actions":["Run"]},"0bc406ca-8631-4fc0-91e0-db0b9476764e":{"id":"/providers/microsoft.powerapps/apis/shared_commondataserviceforapps","displayName":"Microsoft Dataverse","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1566/1.0.1566.2741/commondataserviceforapps/icon.png","dataSources":[],"dependencies":[],"dependents":["34f67edd-726f-4d9a-b83a-b3f4e343a625"],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Premium"},"58273ef6-9e23-4c07-80f6-dcbf2cd20b3d":{"id":"/providers/microsoft.powerapps/apis/shared_teams","displayName":"Microsoft Teams","iconUri":"https://connectoricons-prod.azureedge.net/releases/v1.0.1570/1.0.1570.2764/teams/icon.png","dataSources":[],"dependencies":[],"dependents":["34f67edd-726f-4d9a-b83a-b3f4e343a625"],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{},"apiTier":"Standard"}}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"Affairs":{"entitySetName":"ya_affairs","logicalName":"ya_affair"},"Departments":{"entitySetName":"ya_departments","logicalName":"ya_department"},"Visits":{"entitySetName":"ya_visits","logicalName":"ya_visit"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_affair","componenttype":1},{"logicalname":"ya_department","componenttype":1},{"logicalname":"ya_visit","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_natori_f3385_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_natori_f3385_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

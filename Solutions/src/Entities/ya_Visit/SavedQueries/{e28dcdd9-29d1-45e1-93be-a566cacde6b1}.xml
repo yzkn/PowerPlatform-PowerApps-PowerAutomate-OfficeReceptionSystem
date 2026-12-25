@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{e28dcdd9-29d1-45e1-93be-a566cacde6b1}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_visitid">
+          <cell name="createdon" width="66" />
+          <cell name="ya_visitorscompany" width="128" />
+          <cell name="ya_visitorsdepartment" width="142" />
+          <cell name="ya_visitorsname" width="106" />
+          <cell name="ya_numberofvisitors" width="135" />
+          <cell name="ya_department" width="100" />
+          <cell name="ya_personnelupn" width="112" />
+          <cell name="ya_affair" width="56" />
+          <cell name="ya_affairnotes" width="100" />
+          <cell name="ya_arrivedat" width="100" />
+          <cell name="ya_leftat" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_visit">
+          <attribute name="ya_visitid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_visitorscompany" />
+          <attribute name="ya_visitorsdepartment" />
+          <attribute name="ya_visitorsname" />
+          <attribute name="ya_numberofvisitors" />
+          <attribute name="ya_department" />
+          <attribute name="ya_personnelupn" />
+          <attribute name="ya_affair" />
+          <attribute name="ya_affairnotes" />
+          <attribute name="ya_arrivedat" />
+          <attribute name="ya_leftat" />
+          <attribute name="createdon" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなVisits" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

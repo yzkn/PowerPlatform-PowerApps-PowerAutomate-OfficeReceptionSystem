@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_affair" />
+  <EntityRelationship Name="business_unit_ya_department" />
+  <EntityRelationship Name="business_unit_ya_visit" />
+  <EntityRelationship Name="lk_ya_affair_createdby" />
+  <EntityRelationship Name="lk_ya_affair_modifiedby" />
+  <EntityRelationship Name="lk_ya_department_createdby" />
+  <EntityRelationship Name="lk_ya_department_modifiedby" />
+  <EntityRelationship Name="lk_ya_visit_createdby" />
+  <EntityRelationship Name="lk_ya_visit_modifiedby" />
+  <EntityRelationship Name="owner_ya_affair" />
+  <EntityRelationship Name="owner_ya_department" />
+  <EntityRelationship Name="owner_ya_visit" />
+  <EntityRelationship Name="team_ya_affair" />
+  <EntityRelationship Name="team_ya_department" />
+  <EntityRelationship Name="team_ya_visit" />
+  <EntityRelationship Name="user_ya_affair" />
+  <EntityRelationship Name="user_ya_department" />
+  <EntityRelationship Name="user_ya_visit" />
+  <EntityRelationship Name="ya_Visit_ya_Affair_ya_Affair" />
+  <EntityRelationship Name="ya_Visit_ya_Department_ya_Department" />
+</EntityRelationships>
